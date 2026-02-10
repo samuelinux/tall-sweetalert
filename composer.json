@@ -1,0 +1,41 @@
+{
+  "name": "samuelpereiramachado/tall-sweetalert",
+  "description": "SweetAlert2 auto-injected for Laravel TALL Stack. Zero configuration.",
+  "keywords": [
+    "laravel",
+    "tall-sweetalert",
+    "sweetalert2",
+    "livewire",
+    "tall-stack"
+  ],
+  "homepage": "https://github.com/samuelinux/tall-sweetalert",
+  "type": "library",
+  "minimum-stability": "stable",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Samuel Pereira Machado",
+      "email": "samuelpereiramachado@gmail.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/routing": "^10.0|^11.0|^12.0"
+  },
+  "suggest": {
+    "livewire/livewire": "Required for using alert() and confirm() macros in backend."
+  },
+  "autoload": {
+    "psr-4": {
+      "SamuelPereiraMachado\\TallSweetalert\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "SamuelPereiraMachado\\TallSweetalert\\TallSweetalertServiceProvider"
+      ]
+    }
+  }
+}
